@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Abel&family=Caveat:wght@400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+h1 h3 ul {
+  font-family: 'Caveat', cursive;
+  font-size: 50px;
+}
+
+#titulo {
+  border-style: groove;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 50px;
+  background-color: rgb(245, 152, 140);
+  border-color: rgb(234, 104, 87);
+}
+
+#imgs {
+  margin-top: 50px;
+  color: rgb(201, 73, 56);
+}
+
+a {
+  text-decoration: none;
+  color: firebrick;
+}
+
+body {
+  text-align: center;
+  font-family: 'Caveat', cursive;
+  background-color: rgb(209, 197, 197);
+  font-size: 20px;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 10px 30px 10px;
+}
+
+#feijoada {
+  width: 200px;
+  border-radius: 200px;
+  border-style: groove;
+  border-color: rgb(234, 104, 87);
+  background-color: rgb(245, 152, 140);
+}
+
+#temaki {
+  width: 200px;
+  height: 200px;
+  border-radius: 8000px;
+  border-style: groove;
+  border-color: rgb(234, 104, 87);
+  background-color: rgb(245, 152, 140);
+}
+
+#burrito {
+  width: 200px;
+  height: 200px;
+  border-radius: 1000px;
+  border-style: groove;
+  border-color: rgb(234, 104, 87);
+  background-color: rgb(245, 152, 140);
+}
+
+#pizza {
+  width: 200px;
+  height: 200px;
+  border-radius: 250px;
+  border-style: groove;
+  border-color: rgb(234, 104, 87);
+  background-color: rgb(245, 152, 140);
+}
+
+.avo {
+  width: 80%;
+  margin: auto;
+  display: inline-block;
+}
+
+.pai ul {
+  display: inline-block;
+}
+
+ul {
+  list-style: none;
+}
+
+#campoForm {
+  border-style: groove;
+  border-radius: 8px;
+  width: 50%;
+  margin: auto;
+  padding-bottom: 20px;
+  margin-top: 60px;
+  background-color: rgb(245, 152, 140);
+  border-color: rgb(234, 104, 87);
+}
+
+input {
+  border-radius: 5px;
+  border-style: double;
+  margin-top: 20px;
+}
+
+button {
+  border-radius: 5px;
+  border-style: none;
+  width: 50px;
+  padding: 7px 0px;
+  margin: 20px 20px;
+}
+
+#campo {
+  padding-top: 10px;
+}
+
+h5 {
+  margin-top: 100px;
+}
+
+#icone {
+  width: 20px;
+  border-radius: 700px;
+}
+
+#rodape {
+  margin-top: 0px;
+}
+
+table tr {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+table img {
+  width: 200px;
+}
+
+table td {
+  padding: 30px;
+}
+
+.imgsTabela {
+  width: 250px;
+  height: 250px;
+  border-radius: 8px;
+}
